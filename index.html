@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AgroBot AI | Agricultura Inteligente</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Fondo tecnológico -->
+    <div class="background-effects">
+      <div class="circle circle1"></div>
+      <div class="circle circle2"></div>
+      <div class="circle circle3"></div>
+
+      <div class="grid-lines"></div>
+    </div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <img src="img/Logo.png" alt="AgroBot AI" />
+
+          <h2>AgroBot AI</h2>
+        </div>
+
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+
+          <li><a href="#proyecto">Proyecto</a></li>
+
+          <li><a href="#funcionamiento">Funcionamiento</a></li>
+
+          <li><a href="#componentes">Componentes</a></li>
+
+          <li><a href="#tecnologias">Tecnologías</a></li>
+
+          <li><a href="#galeria">Galería</a></li>
+
+          <li><a href="#equipo">Equipo</a></li>
+
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <span class="badge"> 🌱 Innovación para la agricultura </span>
+
+          <h1>AgroBot AI</h1>
+
+          <h2>Agricultura Inteligente impulsada por Inteligencia Artificial</h2>
+
+          <p>
+            AgroBot AI es un robot autónomo diseñado para recorrer cultivos,
+            detectar enfermedades mediante visión artificial y proporcionar
+            información precisa para apoyar la toma de decisiones de los
+            agricultores.
+          </p>
+
+          <div class="buttons">
+            <a href="#proyecto" class="btn-primary"> Explorar Proyecto </a>
+
+            <a href="#funcionamiento" class="btn-secondary">
+              Ver Funcionamiento
+            </a>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <span>Desplázate</span>
+
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="img/Logo.png" alt="Logo AgroBot AI" />
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="proyecto" class="about">
+      <div class="section-title">
+        <span>¿Qué es AgroBot AI?</span>
+
+        <h2>Tecnología para proteger los cultivos</h2>
+
+        <p>
+          AgroBot AI es un robot autónomo diseñado para recorrer cultivos,
+          detectar enfermedades mediante inteligencia artificial y recopilar
+          información ambiental para apoyar la toma de decisiones de los
+          agricultores.
+        </p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <i class="fas fa-robot"></i>
+          <h3>Robot Autónomo</h3>
+          <p>Recorre los cultivos sin intervención constante del usuario.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-brain"></i>
+          <h3>Inteligencia Artificial</h3>
+          <p>Analiza imágenes para identificar posibles enfermedades.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-location-dot"></i>
+          <h3>GPS</h3>
+          <p>Registra la ubicación exacta de cada planta analizada.</p>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-temperature-half"></i>
+          <h3>Sensores</h3>
+          <p>Mide temperatura, humedad ambiental y humedad del suelo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--==========================
+FUNCIONAMIENTO
+===========================-->
+
+    <section id="funcionamiento" class="timeline-section">
+      <div class="section-title">
+        <span>Funcionamiento</span>
+
+        <h2>¿Cómo trabaja AgroBot AI?</h2>
+
+        <p>
+          El robot realiza un proceso completamente automatizado para
+          inspeccionar los cultivos, detectar enfermedades y registrar
+          información útil para el agricultor.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="circle">1</div>
+          <div class="content">
+            <h3>Inicio del recorrido</h3>
+            <p>
+              El robot enciende sus sistemas y comienza la inspección del
+              cultivo.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="circle">2</div>
+          <div class="content">
+            <h3>Navegación autónoma</h3>
+            <p>
+              Se desplaza por el terreno evitando obstáculos mediante sensores.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="circle">3</div>
+          <div class="content">
+            <h3>Captura de imágenes</h3>
+            <p>La ESP32-CAM toma fotografías de las hojas para su análisis.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="circle">4</div>
+          <div class="content">
+            <h3>Análisis con IA</h3>
+            <p>
+              La inteligencia artificial identifica posibles enfermedades en las
+              plantas.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="circle">5</div>
+          <div class="content">
+            <h3>Registro de datos</h3>
+            <p>
+              Se almacenan la ubicación GPS y los datos ambientales obtenidos.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="circle">6</div>
+          <div class="content">
+            <h3>Resultados</h3>
+            <p>
+              La información se muestra para ayudar al agricultor en la toma de
+              decisiones.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--========================== COMPONENTES ==========================-->
+
+    <section id="componentes" class="components">
+      <div class="section-title">
+        <span>Hardware</span>
+
+        <h2>Componentes de AgroBot AI</h2>
+
+        <p>
+          Estos son los principales componentes electrónicos que permiten el
+          funcionamiento del robot.
+        </p>
+      </div>
+
+      <div class="components-grid">
+        <div class="component-card">
+          <img src="img/Sensor de humedad de suelo.jpg" alt="Sensor de humedad del suelo" />
+          <h3>Sensor de humedad del suelo</h3>
+          <p>
+            Mide la humedad del suelo para determinar la necesidad de riego.
+          </p>
+        </div>
+
+        <div class="component-card">
+          <img src="img/Esp32 Cam.jpg" alt="ESP32-CAM" />
+          <h3>ESP32-CAM</h3>
+          <p>
+            Captura imágenes de las hojas para el análisis mediante Inteligencia
+            Artificial.
+          </p>
+        </div>
+
+        <div class="component-card">
+          <img src="img/GPS NEO-6M.jpg" alt="GPS" />
+          <h3>GPS NEO-6M</h3>
+          <p>Registra la ubicación exacta donde se inspecciona cada planta.</p>
+        </div>
+
+        <div class="component-card">
+          <img src="img/DHT22.jpg" alt="DHT22" />
+          <h3>DHT22</h3>
+          <p>Mide la temperatura y la humedad del ambiente.</p>
+        </div>
+
+        <div class="component-card">
+          <img src="img/HC-SR04.jpg" alt="HC-SR04" />
+          <h3>HC-SR04</h3>
+          <p>
+            Detecta obstáculos para que el robot pueda desplazarse de forma
+            segura.
+          </p>
+        </div>
+
+        <div class="component-card">
+          <img src="img/Chasis 4WD.jpg" alt="Chasis" />
+          <h3>Chasis 4WD</h3>
+          <p>
+            Base del robot donde se integran todos los componentes electrónicos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--========================== Demas categorias. ==========================-->
+
+    <section id="tecnologias" class="technologies">
+      <div class="section-title">
+        <span>Tecnologías</span>
+
+        <h2>Tecnologías Utilizadas</h2>
+
+        <p>
+          AgroBot AI combina desarrollo web, electrónica e inteligencia
+          artificial para crear una solución innovadora para la agricultura.
+        </p>
+      </div>
+
+      <div class="tech-grid">
+        <div class="tech-card">
+          <i class="fab fa-html5"></i>
+          <h3>HTML5</h3>
+          <p>Estructura de la página web.</p>
+        </div>
+
+        <div class="tech-card">
+          <i class="fab fa-css3-alt"></i>
+          <h3>CSS3</h3>
+          <p>Diseño y estilos modernos.</p>
+        </div>
+
+        <div class="tech-card">
+          <i class="fab fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>Interactividad y animaciones.</p>
+        </div>
+
+        <div class="tech-card">
+          <i class="fas fa-microchip"></i>
+          <h3>Arduino IDE</h3>
+          <p>Programación del robot.</p>
+        </div>
+
+        <div class="tech-card">
+          <i class="fas fa-camera"></i>
+          <h3>ESP32-CAM</h3>
+          <p>Captura de imágenes.</p>
+        </div>
+
+        <div class="tech-card">
+          <i class="fas fa-brain"></i>
+          <h3>Inteligencia Artificial</h3>
+          <p>Análisis de enfermedades en hojas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--==========================
+GALERÍA
+==========================-->
+
+    <section id="galeria" class="gallery">
+      <div class="section-title">
+        <span>Galería</span>
+
+        <h2>Desarrollo de AgroBot AI</h2>
+
+        <p>
+          Conoce el proceso de diseño, construcción y pruebas de nuestro robot
+          autónomo.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="img/Galeria/foto10.jpeg" alt="Diseño del robot" />
+          <div class="gallery-info">
+            <h3>Diseño del carro</h3>
+            <p>Modelaje y Diagrama</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="img/Galeria/foto1.jpeg" alt="Electrónica" />
+          <div class="gallery-info">
+            <h3>Electrónica</h3>
+            <p>Montaje de los componentes.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="img/Galeria/foto3.png" alt="Programación" />
+          <div class="gallery-info">
+            <h3>Programación</h3>
+            <p>Desarrollo del software.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="img/Galeria/foto4.jpeg" alt="Pruebas" />
+          <div class="gallery-info">
+            <h3>Pruebas</h3>
+            <p>Evaluación del robot.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="img/Galeria/foto5.png" alt="Cultivo" />
+          <div class="gallery-info">
+            <h3>Contenido añadido extra+</h3>
+            <p>Diseño estetico en 3D chassis.</p>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="img/Galeria/foto6.png" alt="Robot" />
+          <div class="gallery-info">
+            <h3>AgroBot AI</h3>
+            <p>Resultado final del proyecto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--==========================
+EQUIPO
+==========================-->
+
+    <section id="equipo" class="team">
+      <div class="section-title">
+        <span>Nuestro Equipo</span>
+
+        <h2>Desarrolladores de AgroBot AI</h2>
+
+        <p>
+          Conoce a los integrantes responsables del diseño, desarrollo y
+          construcción del proyecto.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="img/equipo/allan.png" alt="Allan Ayala" />
+
+          <h3>Allan Ayala</h3>
+
+          <span>Desarrollador web, modelaje 3d y programacion IA</span>
+
+          <p>
+            Desarrollo web, diseñador de los modelos 3D usados y programacion de
+            la inteligencia artificial.
+          </p>
+        </div>
+
+        <div class="team-card">
+          <img src="img/equipo/allan.png" alt="Anthony Hernandez" />
+
+          <h3>Anthony Hernandez</h3>
+
+          <span> Mente creativa del proyecto e electronica</span>
+
+          <p>
+            Encargado del montaje y conexión de los componentes electrónicos
+            como ideas a añadir.
+          </p>
+        </div>
+
+        <div class="team-card">
+          <img src="img/equipo/allan.png" alt="Ana Diaz" />
+
+          <h3>Ana Diaz</h3>
+
+          <span>Presentadora y programadora del proyecto</span>
+
+          <p>
+            encargada de presentar el proyecto y programar las funcionalidades.
+          </p>
+        </div>
+
+        <div class="team-card">
+          <img src="img/equipo/allan.png" alt="Otto" />
+
+          <h3>Otto</h3>
+          </h3>
+
+          <span>Lider del proyecto, organizador y electronica</span>
+
+          <p>Encargado de poner orden como ejecutar el proyecto y apoyar.</p>
+        </div>
+
+        <div class="team-card">
+          <img src="img/equipo/allan.png" alt="Alexander" />
+
+          <h3>Alexander</h3>
+
+          <span> electronica e pruebas</span>
+
+          <p>Colaborador en la electrónica y pruebas del robot.</p>
+        </div>
+      </div>
+    </section>
+
+      <!--==========================
+Analisis ia
+==========================-->
+
+<section class="analyzer">
+
+    <div class="section-title">
+
+        <span>Prueba AgroBot AI</span>
+
+        <h2>Simulador de Análisis</h2>
+
+        <p>
+            Carga una imagen de una hoja y observa cómo AgroBot AI realizaría el análisis.
+        </p>
+
+    </div>
+
+    <div class="analyzer-container">
+
+        <input type="file" id="imageInput" accept="image/*">
+
+        <div class="preview">
+
+            <img id="previewImage" src="img/logo.png" alt="Vista previa">
+
+        </div>
+
+        <button id="analyzeBtn" class="btn-primary">
+
+            Analizar Hoja
+
+        </button>
+
+        <div class="progress">
+
+            <div class="progress-bar" id="progressBar"></div>
+
+        </div>
+
+        <div class="result" id="result">
+
+            Esperando imagen...
+
+        </div>
+
+    </div>
+
+</section>
+
+          <!--==========================
+Conctatos
+==========================-->
+
+ <section id="contacto" class="contact">
+
+    <div class="section-title">
+
+        <span>Contacto</span>
+
+        <h2>¿Quieres conocer más sobre AgroBot AI?</h2>
+
+        <p>
+            Si deseas obtener más información sobre el proyecto o comunicarte con nuestro equipo, completa el siguiente formulario.
+        </p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <form>
+
+            <input type="text" placeholder="Nombre completo">
+
+            <input type="email" placeholder="Correo electrónico">
+
+            <textarea rows="6" placeholder="Escribe tu mensaje..."></textarea>
+
+            <button type="submit" class="btn-primary">
+
+                Enviar mensaje
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+    <script src="js/script.js"></script>
+
+    <div class="particles">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <footer class="footer">
+
+    <div class="footer-content">
+
+        <div>
+
+            <h2>🌱 AgroBot AI</h2>
+
+            <p>
+                Proyecto de robótica e inteligencia artificial orientado al monitoreo inteligente de cultivos.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Enlaces</h3>
+
+            <a href="#inicio">Inicio</a>
+            <a href="#proyecto">Proyecto</a>
+            <a href="#componentes">Componentes</a>
+            <a href="#contacto">Contacto</a>
+
+        </div>
+
+        <div>
+
+            <h3>Información</h3>
+
+            <p>📍 INTECAP Santa Lucia Cotz..</p>
+
+            <p>📧 agrobotai@gmail.com</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 AgroBot AI | Todos los derechos reservados.
+
+    </div>
+
+</footer>
+  </body>
+</html>
